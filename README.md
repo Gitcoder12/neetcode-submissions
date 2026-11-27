@@ -107,3 +107,9 @@ This section supplements the maintainer-authored README above; it does not repla
 - Solving Two Integer Sum with a hash map
 - Applying binary search to a sorted array
 - Comparing time and space complexity across interview solutions
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
