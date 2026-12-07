@@ -1,5 +1,25 @@
 # NeetCode Solutions — @Gitcoder12
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [What is this?](#what-is-this) | Chapter |
+| 02 · [How GitHub Sync works](#how-github-sync-works) | Chapter |
+| 03 · [Repository structure](#repository-structure) | Chapter |
+| 04 · [Supported languages](#supported-languages) | Chapter |
+| 05 · [Settings](#settings) | Chapter |
+| 06 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 07 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 08 · [Confirmed findings](#confirmed-findings) | Section |
+| 09 · [Next actions](#next-actions) | Section |
+| 10 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
 ---
@@ -108,8 +128,3 @@ This section supplements the maintainer-authored README above; it does not repla
 - Applying binary search to a sorted array
 - Comparing time and space complexity across interview solutions
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
